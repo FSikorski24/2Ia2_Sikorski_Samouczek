@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samouczek HTML">
+    <meta name="keywords" content="HTML, CSS, samouczek">
+    <meta name="author" content="Franciszek Sikorski">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Samouczek</title>
+    <style>
+        /* Dodatkowe style dla tej strony */
+        header {
+            display: flex;
+            flex-direction: column;
+        }
+        header h1 {
+            height: 30%;
+            margin: 0;
+        }
+        ul {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 1vh;
+            justify-content: center;
+
+        }
+        section {
+            width: auto;
+            margin: 10% auto;
+            padding: 0 5%;
+            height: auto;
+        }
+        section p {
+            display: block;
+            margin: 0 0 1rem 0;
+            text-align: left;
+            color: #ffffff;
+            font-size: 1rem;
+            line-height: 1.4;
+            z-index: 2;
+        }
+        @media only screen and (max-width: 850px) {
+        main {
+            margin-top: 8vh;
+        }
+        header {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 5vh;
+            height: calc(10vh + 100px);
+            margin-top: 1vh;
+        }
+        header h1 {
+            height: 100%;
+            margin: 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Wstęp do HTML</h1>
+            <p><a href="../index.html">Powrót do strony głównej</a></p>
+            <p><a href="./Wstep.html">Wstecz</a></p>
+        </header>
+        <section>
+            <div>
+            <p>Wstęp do HTML</p>
+            <p><strong>HTML (HyperText Markup Language)</strong> to język znaczników używany do tworzenia stron internetowych. Jest to podstawowy język, który pozwala na strukturyzowanie treści na stronie, definiowanie elementów takich jak nagłówki, akapity, listy, linki, obrazy i wiele innych.</p>
+            </div>
+            <div>
+                <p>Każda strona HTML składa się z kilku podstawowych elementów. Struktura strony powinna wyglądać następująco:</p>
+                <pre>
+                <code>
+<span>&lt;html&gt;</span>
+    <span>&lt;head&gt;</span>
+        &lt;title&gt;Moja strona&lt;/title&gt;
+    <span>&lt;/head&gt;</span>
+    <span>&lt;body&gt;</span>
+        &lt;h1&gt;Witaj na mojej stronie!&lt;/h1&gt;
+        &lt;p&gt;To jest prosty paragraf.&lt;/p&gt;
+    <span>&lt;/body&gt;</span>
+<span>&lt;/html&gt;</span>
+                </code>
+                </pre>
+                <p>Najważniejszymi elementami html jest sam znacznik <span>&lt;html&gt;</span> gdyż to on mówi o otwarciu dokumentu. Poniżej niego jest sekcja <span>&lt;head&gt;</span> zawierająca meta dane i informacje dla przeglądarki, a następnie sekcja <span>&lt;body&gt;</span> z treścią strony czyli widocznymi danymi które przeglądarka ma wyświetlić.</p>
+                <p>Oprócz podstawowych elementów, HTML umożliwia tworzenie złożonych struktur za pomocą różnych znaczników i atrybutów. Są jednak pewne normy i najlepsze praktyki, które powinny być stosowane, aby zapewnić poprawne wyświetlanie i dostępność strony. Powinno się korzystać z meta danych oraz informacji dla przeglądarki by dobrze odczytała plik. Powinniśmy dać <span>&lt;!DOCTYPE html&gt;</span> by zapewnić poprawne wyświetlanie strony w różnych przeglądarkach, język w jakim jest strona trzeba zdefiniować w znaczniku <span>&lt;html&gt;</span> a dane takie jak enkoder znaków <span>UTF-8</span> w metadanych.</p>
+                <pre>
+                <code>
+<span>&lt;!DOCTYPE html&gt;</span>
+&lt;html <span>lang="pl"</span>&gt;
+    &lt;head&gt;
+        <span>&lt;meta charset="UTF-8"&gt;
+        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span>
+        &lt;title&gt;Moja strona&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;h1&gt;Witaj na mojej stronie!&lt;/h1&gt;
+        &lt;p&gt;To jest prosty paragraf.&lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+                </code>
+                </pre>
+                <p>Kolejnymi ważnymi elementami są znaczniki takie jak <span>&lt;h1&gt;</span>, <span>&lt;h2&gt;</span>, <span>&lt;p&gt;</span>, <span>&lt;a&gt;</span>, <span>&lt;img&gt;</span>, <span>&lt;title&gt;</span> i wiele innych.</p>
+                <p>Znaczniki te pozwalają na tworzenie nagłówków, akapitów, linków, obrazów i innych elementów na stronie. Każdy znacznik ma swoje specyficzne zastosowanie i atrybuty, które można dostosować do swoich potrzeb. Nie są one jednak wymagane, jedynie zalecane. Wymagany jest za to &lt;title&gt;.</p>
+            </div>
+        </section>
+        <footer>
+            <img src="../gif/mario.gif" width="100" height="100" alt="Mario GIF">
+            <p>&copy; 2026 Franciszek Sikorski. Wszelkie prawa zastrzeżone.</p>
+        </footer>
+    </main>
+</body>
+</html>

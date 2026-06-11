@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samouczek HTML">
+    <meta name="keywords" content="HTML, CSS, samouczek">
+    <meta name="author" content="Franciszek Sikorski">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Samouczek</title>
+    <style>
+        /* Dodatkowe style dla tej strony */
+        header {
+            display: flex;
+            flex-direction: column;
+        }
+        header h1 {
+            height: 30%;
+            margin: 0;
+        }
+        ul {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 1vh;
+            justify-content: center;
+
+        }
+        section {
+            width: auto;
+            margin: 10% auto;
+            padding: 0 5%;
+            height: auto;
+        }
+        section p {
+            display: block;
+            margin: 0 0 1rem 0;
+            text-align: left;
+            color: #ffffff;
+            font-size: 1rem;
+            line-height: 1.4;
+            z-index: 2;
+        }
+        @media only screen and (max-width: 850px) {
+        main {
+            margin-top: 8vh;
+        }
+        header {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 5vh;
+            height: calc(10vh + 100px);
+            margin-top: 1vh;
+        }
+        header h1 {
+            height: 100%;
+            margin: 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Animacja w HTML</h1>
+            <p><a href="../index.html">Powrót do strony głównej</a></p>
+            <p><a href="./Koncowe.html">Wstecz</a></p>
+        </header>
+        <section>
+            <div id="part">
+                <p>Animacje w CSS pozwalają na tworzenie dynamicznych efektów wizualnych, które mogą przyciągać uwagę użytkowników i poprawiać interakcję z stroną. Można animować różne właściwości CSS, takie jak pozycja, rozmiar, kolor czy przezroczystość elementów. Animacje można definiować za pomocą kluczowych klatek (keyframes), które określają, jak element powinien się zmieniać w czasie.</p>
+                <p>Pierwszym krokiem jest zdefiniowanie pozycji początkowej, jak długo ma trwać animacja oraz dodatkowe właściwości, takie jak infinite które pozwala na nieskończone powtarzanie animacji.</p>
+                <pre><code>
+footer img{
+    position: absolute;
+    left: -10%;
+    z-index: 5;
+    animation: move 5s linear infinite;
+    bottom: 100%;
+}
+                </code></pre>
+                <p>Póżniej wystarczy zdefiniować animację za pomocą @keyframes:</p>
+                <pre><code>
+@keyframes move {
+    0% { 
+            left: -10%;
+    }
+    100% { 
+            left: 100%;
+    }
+}
+                </code></pre>
+                <p>Dla przykładu, właśnie te style zostały wykorzystane do swobodnego przesuwania gif'a naszego Mario w stopce.</p>
+                <p>Ważne jest to że animacje mogą być kontrolowane przez użytkownika, np. poprzez hover. Oś czasu wykonania naszej animacji w tych 5 sekundach jest napisana za pomocą procentów wykonania animacji.</p>
+                <p>Skoro jesteśmy już przy robieniu animacji trzeba wspomnieć o wartości obrazów i jest to rotate. Rotate pozwala na obracanie elementów w przestrzeni 2D i wykożystujemy do tego celu wartość degrees ( np. <span>rotate: 45deg;</span> ).</p>
+            </div>
+        </section>
+        <footer>
+            <img src="../gif/mario.gif" width="100" height="100" alt="Mario GIF">
+            <p>&copy; 2026 Franciszek Sikorski. Wszelkie prawa zastrzeżone.</p>
+        </footer>
+    </main>
+</body>
+</html>

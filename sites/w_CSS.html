@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samouczek HTML">
+    <meta name="keywords" content="HTML, CSS, samouczek">
+    <meta name="author" content="Franciszek Sikorski">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Samouczek</title>
+    <style>
+        /* Dodatkowe style dla tej strony */
+        header {
+            display: flex;
+            flex-direction: column;
+        }
+        header h1 {
+            height: 30%;
+            margin: 0;
+        }
+        ul {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 1vh;
+            justify-content: center;
+
+        }
+        section {
+            width: auto;
+            margin: 10% auto;
+            padding: 0 5%;
+            height: auto;
+        }
+        section p {
+            display: block;
+            margin: 0 0 1rem 0;
+            text-align: left;
+            color: #ffffff;
+            font-size: 1rem;
+            line-height: 1.4;
+            z-index: 2;
+        }
+        @media only screen and (max-width: 850px) {
+        main {
+            margin-top: 8vh;
+        }
+        header {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 5vh;
+            height: calc(10vh + 100px);
+            margin-top: 1vh;
+        }
+        header h1 {
+            height: 100%;
+            margin: 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>CSS</h1>
+            <p><a href="../index.html">Powrót do strony głównej</a></p>
+            <p><a href="./Ogolne.html">Wstecz</a></p>
+        </header>
+        <section>
+            <div>
+            <p>Informacje o CSS</p>
+            <p>CSS, czyli Cascading Style Sheets, to język służący do opisywania wyglądu i formatowania dokumentów HTML. CSS pozwala na oddzielenie treści od prezentacji, co umożliwia łatwiejsze zarządzanie wyglądem strony internetowej.</p>
+            <p>CSS działa na zasadzie kaskadowości, co oznacza, że style mogą być dziedziczone i nadpisywane. Można definiować style dla różnych elementów HTML, takich jak kolory, czcionki, marginesy, układ i wiele innych.</p>
+            <p>Podstawowa składnia CSS składa się z selektora, deklaracji i wartości. Na przykład, aby ustawić kolor tekstu na czerwony dla wszystkich nagłówków h1, można użyć następującego kodu CSS:</p>
+            <pre>
+            <code>
+h1 {
+    color: red;
+}
+            </code>
+            </pre>
+            <p>Wszystkie przykłady zostaną przedstawione w formie kodu w plikach .css dołączonych do stron.</p>
+            </div>
+            <div>
+                <p>CSS daje nam możliwość edycji wyglądu jakiego kolwiek elementu naszej strony, jest to nie zawsze przyjemne lecz końcowo strona będzie wyglądać o wiele lepiej.</p>
+                <p>Różnych wartości w różnych znacznikach jest wiele, wszystkich nie trzeba znać na pamięć bo często się powtarzają. Najważniejsze by wymienić takie które się wyróżniają lub są najbardziej użyteczne.</p>
+                <p>Wartości font to pracztycznie podstawa, color, background-color oraz width i height również ale są to wartości które zostają w pamięci bardzo prosto. Inaczej jest z display i position, jest to nieco mniej intuicyjne.</p>
+                <pre>
+                <code>
+display: block | inline | flex | grid | none;
+position: static | relative | absolute | fixed | sticky;
+                </code>
+                </pre>
+                <p>Te dwie właściwości mogą wydawać się proste do zrozumienia ale wymagają praktyki by opanować je jeżeli chodzi o poprawne użycie. Przejdziemy po kolei i omówimy je szczegółowo.</p>
+                <p>Omówimy na początku display.</p>
+                <p>Display to właściwość CSS, która określa, jak element HTML jest wyświetlany na stronie. Istnieje wiele wartości dla tej właściwości, ale najważniejsze z nich to:</p>
+                <ol>
+                    <li><strong>block</strong>: Element jest wyświetlany jako blok, co oznacza, że zajmuje całą szerokość dostępnego miejsca i zaczyna się od nowej linii.</li>
+                    <li><strong>inline</strong>: Element jest wyświetlany jako element liniowy, co oznacza, że zajmuje tylko tyle miejsca, ile potrzebuje, i nie zaczyna się od nowej linii.</li>
+                    <li><strong>flex</strong>: Element jest wyświetlany jako elastyczny kontener, który pozwala na łatwe rozmieszczanie i wyrównywanie jego dzieci.</li>
+                    <li><strong>grid</strong>: Element jest wyświetlany jako siatka, która pozwala na tworzenie złożonych układów stron.</li>
+                    <li><strong>none</strong>: Element nie jest wyświetlany w ogóle.</li>
+                </ol>
+                <br>
+                <p>Każda z tych wartości ma swoje zastosowania i może być używana w różnych sytuacjach, w zależności od tego, jak chcemy, aby nasza strona wyglądała i jak chcemy, aby elementy były rozmieszczone.</p>
+                <p>Omówimy teraz position.</p>
+                <p>Position to właściwość CSS, która określa, jak element jest pozycjonowany na stronie. Istnieje kilka wartości dla tej właściwości, ale najważniejsze z nich to:</p>
+                <ol>
+                    <li><strong>static</strong>: Jest to domyślna wartość, która oznacza, że element jest pozycjonowany zgodnie z normalnym przepływem dokumentu.</li>
+                    <li><strong>relative</strong>: Element jest pozycjonowany względem swojego normalnego położenia. Można go przesuwać za pomocą właściwości top, right, bottom i left.</li>
+                    <li><strong>absolute</strong>: Element jest pozycjonowany względem najbliższego przodka, który ma ustawioną wartość position na relative, absolute lub fixed. Jeśli taki przodek nie istnieje, element jest pozycjonowany względem całego dokumentu.</li>
+                    <li><strong>fixed</strong>: Element jest pozycjonowany względem okna przeglądarki i pozostaje na swoim miejscu nawet podczas przewijania strony.</li>
+                    <li><strong>sticky</strong>: Element jest pozycjonowany względnie do swojego normalnego położenia, ale staje się "przyklejony" do określonej pozycji w momencie, gdy użytkownik przewija stronę.</li>
+                </ol>
+                <br>
+                <p>Wartości te krótko mówiąc pomagają nam kontrolować rozmieszczenie elementów na stronie oraz ich zachowanie w zależności od szerokości i wysokości okna przeglądarki.</p>
+                <p>Position wiąże się też z responsywnością stron oraz wartościami top, bottom, left i right.</p>
+                <p>Responsywność stron to zdolność strony do dostosowywania się do różnych rozmiarów ekranów i urządzeń. Właściwość position może być używana w połączeniu z media queries, aby tworzyć responsywne układy stron, które wyglądają dobrze na różnych urządzeniach.</p>
+                <p>Wartości top, bottom, left i right są używane do określania odległości elementu od odpowiednich krawędzi jego kontenera, gdy element ma ustawioną wartość position na relative, absolute, fixed lub sticky. Na przykład, jeśli element ma position: absolute; i top: 10px;, oznacza to, że element będzie pozycjonowany 10 pikseli od górnej krawędzi swojego kontenera.</p>
+                <p>Podsumowując, właściwości display i position są kluczowemi narzędziami w CSS, które pozwalają na kontrolowanie wyglądu i układu elementów na stronie internetowej. Zrozumienie ich działania i zastosowania jest niezbędne do tworzenia atrakcyjnych i funkcjonalnych stron internetowych.</p>
+                
+            </div>
+        </section>
+        <footer>
+            <img src="../gif/mario.gif" width="100" height="100" alt="Mario GIF">
+            <p>&copy; 2026 Franciszek Sikorski. Wszelkie prawa zastrzeżone.</p>
+        </footer>
+    </main>
+</body>
+</html>

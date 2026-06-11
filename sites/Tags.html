@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samouczek HTML">
+    <meta name="keywords" content="HTML, CSS, samouczek">
+    <meta name="author" content="Franciszek Sikorski">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Samouczek</title>
+    <style>
+        /* Dodatkowe style dla tej strony */
+        header {
+            display: flex;
+            flex-direction: column;
+        }
+        header h1 {
+            height: 30%;
+            margin: 0;
+        }
+        ul {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 1vh;
+            justify-content: center;
+
+        }
+        section {
+            width: auto;
+            margin: 10% auto;
+            padding: 0 5%;
+            height: auto;
+        }
+        section p {
+            display: block;
+            margin: 0 0 1rem 0;
+            text-align: left;
+            color: #ffffff;
+            font-size: 1rem;
+            line-height: 1.4;
+            z-index: 2;
+        }
+        @media only screen and (max-width: 850px) {
+        main {
+            margin-top: 8vh;
+        }
+        header {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 5vh;
+            height: calc(10vh + 100px);
+            margin-top: 1vh;
+        }
+        header h1 {
+            height: 100%;
+            margin: 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Znaczniki i atrybuty w HTML 5</h1>
+            <p><a href="../index.html">Powrót do strony głównej</a></p>
+            <p><a href="./Wstep.html">Wstecz</a></p>
+        </header>
+        <section>
+            <div>
+            <p>Podstawowe znaczniki</p>
+            <p>Poniżej przedstawione są najważniejsze znaczniki w HTML 5:</p>
+            </div>
+            <div>
+                <p>Jak poprzednio powiedzieliśmy, podstawowa struktura dokumentu HTML wygląda następująco:</p>
+                <pre>
+                <code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="pl"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+        &lt;title&gt;Moja strona&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;h1&gt;Witaj na mojej stronie!&lt;/h1&gt;
+        &lt;p&gt;To jest prosty paragraf.&lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+                </code>
+                </pre>
+                <p>Jednak my nie ograniczmy się do samego stworzenia podstawowej struktury, ale również do zrozumienia, jak każda część działa i jak można ją wykorzystać do tworzenia efektywnych i estetycznych stron internetowych.</p>
+                <p>Z podstawową strukturą dokumentu HTML wygląda na tyle gdyż została ona zaprezentowana na naszej pierwszej stronie jak i teraz.</p>
+                <p>Jedyne co można dopowiedzieć to to, że każda strona HTML powinna zawierać te podstawowe elementy, aby była poprawnie wyświetlana w przeglądarkach i że trzeba poprawnie wykorzystywać te elementy jak i zamykać te ostatnie zanim zamkniemy nadrzędne.</p>
+                <p>Są też wyjątki jeżeli chodzi o zamykanie znaczników, są to znaczniki pojedyńcze, np. <span>&lt;img&gt;</span> lub <span>&lt;br&gt;</span> ale wyjątkami mogą być też inne znaczniki.</p>
+            </div>
+            <div>
+                <p>Poniżej przedstawione są znaczniki w HTML 5 które są uważane za podstawe:</p>
+                <pre>
+                <code>
+<span>&lt;!DOCTYPE html&gt;</span> - Deklaracja typu dokumentu, informuje przeglądarkę o wersji HTML używanej w dokumencie.
+<span>&lt;html&gt;</span> - Główny element, który zawiera całą zawartość strony.
+<span>&lt;head&gt;</span> - Sekcja zawierająca meta dane, tytuł strony, linki do stylów i skryptów.
+<span>&lt;body&gt;</span> - Sekcja zawierająca treść strony, która jest wyświetlana użytkownikowi.
+
+
+<span>&lt;h1&gt;</span> do <span>&lt;h6&gt;</span> - Nagłówki, gdzie &lt;h1&gt; jest najwyższym poziomem, a &lt;h6&gt; najniższym.
+<span>&lt;p&gt;</span> - Paragraf, używany do grupowania tekstu.
+<span>&lt;a&gt;</span> - Link, używany do tworzenia hiperłączy.
+wartości atrybutów:
+href="url" - Określa adres URL, na który ma prowadzić link.
+<span>&lt;img&gt;</span> - Obraz, używany do wstawiania obrazów na stronę.
+wartości atrybutów:
+href="url" - Określa adres URL, na który ma prowadzić link.
+src="ścieżka" - Określa ścieżkę do pliku obrazu.
+alt="tekst" - Określa tekst alternatywny dla obrazu.
+width="szerokość" - Określa szerokość obrazu.
+height="wysokość" - Określa wysokość obrazu.
+
+
+<span>&lt;ul&gt;</span> - Lista nieuporządkowana, używana do tworzenia list punktowanych.
+<span>&lt;ol&gt;</span> - Lista uporządkowana, używana do tworzenia list numerowanych.
+<span>&lt;li&gt;</span> - Element listy, używany wewnątrz &lt;ul&gt; lub &lt;ol&gt; do definiowania poszczególnych pozycji listy.
+
+
+<span>&lt;div&gt;</span> - Kontener, używany do grupowania elementów i stosowania stylów CSS.
+<span>&lt;span&gt;</span> - Kontener liniowy, używany do grupowania tekstu lub innych elementów w celu stosowania stylów CSS.
+
+
+<span>&lt;br&gt;</span> - Znak nowego wiersza, używany do rozdzielenia tekstu na kilka linii.
+<span>&lt;hr&gt;</span> - Pozioma linia, używana do oddzielania sekcji treści.
+
+
+<span>&lt;table&gt;</span> - Tabela, używana do prezentacji danych w formie tabelarycznej.
+<span>&lt;tr&gt;</span> - Wiersz tabeli, używany wewnątrz &lt;table&gt; do definiowania wierszy.
+<span>&lt;td&gt;</span> - Komórka tabeli, używana wewnątrz &lt;tr&gt; do definiowania komórek danych.
+<span>&lt;th&gt;</span> - Nagłówek tabeli, używany wewnątrz &lt;tr&gt; do definiowania komórek nagłówkowych.
+
+
+<span>&lt;pre&gt;</span> - Preformatowany tekst, używany do wyświetlania tekstu w formacie zachowującym białe znaki i formatowanie.
+<span>&lt;code&gt;</span> - Kod, używany do oznaczania fragmentów kodu komputerowego.
+
+
+<span>&lt;b&gt;</span> - Pogrubienie, używany do wyróżnienia tekstu.
+<span>&lt;i&gt;</span> - Kursywa, używany do wyróżnienia tekstu.
+<span>&lt;strong&gt;</span> - Silne wyróżnienie, używany do podkreślenia ważności tekstu.
+<span>&lt;em&gt;</span> - Emfaza, używany do podkreślenia ważności tekstu.
+
+
+<span>&lt;link&gt;</span> - Link, używany do łączenia z zewnętrznymi zasobami, takimi jak arkusze stylów CSS.
+wartości atrybutów:
+rel="stylesheet" - Określa, że link jest arkuszem stylów.
+href="../folder/twój_styl.css" - Określa ścieżkę do pliku CSS.
+<span>&lt;meta&gt;</span> - Meta dane, używany do definiowania informacji o dokumencie, takich jak charset, viewport, description itp.
+wartości atrybutów:
+charset="UTF-8" - Określa kodowanie znaków używane w dokumencie.
+name="viewport" content="width=device-width, initial-scale=1.0" - Określa ustawienia widoku dla urządzeń mobilnych, zapewniając responsywność strony.
+                </code>
+                </pre>
+            </div>
+        </section>
+        <footer>
+            <img src="../gif/mario.gif" width="100" height="100" alt="Mario GIF">
+            <p>&copy; 2026 Franciszek Sikorski. Wszelkie prawa zastrzeżone.</p>
+        </footer>
+    </main>
+</body>
+</html>

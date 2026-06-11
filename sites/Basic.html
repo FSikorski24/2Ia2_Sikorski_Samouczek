@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samouczek HTML">
+    <meta name="keywords" content="HTML, CSS, samouczek">
+    <meta name="author" content="Franciszek Sikorski">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Samouczek</title>
+    <style>
+        /* Dodatkowe style dla tej strony */
+        header {
+            display: flex;
+            flex-direction: column;
+        }
+        header h1 {
+            height: 30%;
+            margin: 0;
+        }
+        ul {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 1vh;
+            justify-content: center;
+
+        }
+        section {
+            width: auto;
+            margin: 10% auto;
+            padding: 0 5%;
+            height: auto;
+        }
+        section p {
+            display: block;
+            margin: 0 0 1rem 0;
+            text-align: left;
+            color: #ffffff;
+            font-size: 1rem;
+            line-height: 1.4;
+            z-index: 2;
+        }
+        @media only screen and (max-width: 850px) {
+        main {
+            margin-top: 8vh;
+        }
+        header {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 5vh;
+            height: calc(10vh + 100px);
+            margin-top: 1vh;
+        }
+        header h1 {
+            height: 100%;
+            margin: 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Struktura dokumentu HTML</h1>
+            <p><a href="../index.html">Powrót do strony głównej</a></p>
+            <p><a href="./Wstep.html">Wstecz</a></p>
+        </header>
+        <section>
+            <div>
+            <p>Podstawowa struktura dokumentu HTML</p>
+            <p>Każda strona HTML składa się z kilku podstawowych elementów. Struktura strony powinna zawierać znacznik <span>&lt;html&gt;</span>, sekcję <span>&lt;head&gt;</span> i sekcję <span>&lt;body&gt;</span>. Potrzebne są również meta dane i informacje dla przeglądarki, ze względu na przyjęte standardy.</p>
+            </div>
+            <div>
+                <p>Jak poprzednio powiedzieliśmy, podstawowa struktura dokumentu HTML wygląda następująco:</p>
+                <pre>
+                <code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="pl"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+        &lt;title&gt;Moja strona&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;h1&gt;Witaj na mojej stronie!&lt;/h1&gt;
+        &lt;p&gt;To jest prosty paragraf.&lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+                </code>
+                </pre>
+                <p>Jednak my nie ograniczmy się do samego stworzenia podstawowej struktury, ale również do zrozumienia, jak każda część działa i jak można ją wykorzystać do tworzenia efektywnych i estetycznych stron internetowych.</p>
+                <p>Z podstawową strukturą dokumentu HTML wygląda na tyle gdyż została ona zaprezentowana na naszej pierwszej stronie jak i teraz.</p>
+                <p>Jedyne co można dopowiedzieć to to, że każda strona HTML powinna zawierać te podstawowe elementy, aby była poprawnie wyświetlana w przeglądarkach i że trzeba poprawnie wykorzystywać te elementy jak i zamykać te ostatnie zanim zamkniemy nadrzędne.</p>
+                <p>Są też wyjątki jeżeli chodzi o zamykanie znaczników, są to znaczniki pojedyńcze, np. <span>&lt;img&gt;</span> lub <span>&lt;br&gt;</span> ale wyjątkami mogą być też inne znaczniki.</p>
+            </div>
+        </section>
+        <footer>
+            <img src="../gif/mario.gif" width="100" height="100" alt="Mario GIF">
+            <p>&copy; 2026 Franciszek Sikorski. Wszelkie prawa zastrzeżone.</p>
+        </footer>
+    </main>
+</body>
+</html>
